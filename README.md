@@ -47,7 +47,7 @@ On Windows, tick **"Add Python to PATH"** during installation.
 
 ### 2. Download this project
 ```
-git clone https://github.com/YOUR-USERNAME/ai-interviewer.git
+git clone https://github.com/Xset-Gg/ai-interviewer.git
 cd ai-interviewer
 ```
 (Or click the green **Code** button on GitHub, then **Download ZIP**, and unzip it.)
