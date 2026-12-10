@@ -1,4 +1,4 @@
-# AI Interviewer
+# InterviewPilot
 
 Practise a real job interview with an AI video interviewer, for free.
 
@@ -47,8 +47,8 @@ On Windows, tick **"Add Python to PATH"** during installation.
 
 ### 2. Download this project
 ```
-git clone https://github.com/Xset-Gg/ai-interviewer.git
-cd ai-interviewer
+git clone https://github.com/Xset-Gg/interview-pilot.git
+cd interview-pilot
 ```
 (Or click the green **Code** button on GitHub, then **Download ZIP**, and unzip it.)
 
@@ -62,7 +62,7 @@ pip install -r requirements.txt
 | Key | Where to get it |
 |---|---|
 | `GROQ_API_KEY` | https://console.groq.com/keys : sign up, click **Create API Key**, and copy it (it starts with `gsk_`) |
-| `BEY_API_KEY` | https://app.bey.dev : sign up, open **API Keys**, and create one (it starts with `sk-`) |
+| `BEY_API_KEY` | https://www.beyondpresence.ai : sign up, open **API Keys** in your dashboard, and create one (it starts with `sk-`) |
 
 ### 5. Put your keys in a `.env` file
 Copy `.env.example` to a new file called `.env` in the same folder:
@@ -109,7 +109,7 @@ Your browser opens at **http://localhost:8501**. To stop the app, press `Ctrl + 
 pip install pywebview pyinstaller
 python build_exe.py
 ```
-The program is built in `dist/AI Interviewer/`. Put your `.env` file next to `AI Interviewer.exe`; the keys are never packed inside the program.
+The program is built in `dist/InterviewPilot/`. Put your `.env` file next to `InterviewPilot.exe`; the keys are never packed inside the program.
 
 ---
 

@@ -1,4 +1,4 @@
-"""Build AI Interviewer.exe into dist/AI Interviewer/ (run: python build_exe.py)."""
+"""Build InterviewPilot.exe into dist/InterviewPilot/ (run: python build_exe.py)."""
 
 import PyInstaller.__main__
 
@@ -6,7 +6,7 @@ APP_FILES = ["app.py", "ai_helpers.py", "auth.py", "avatar.py", "landing.py", "t
 
 args = [
     "desktop.py",
-    "--name", "AI Interviewer",
+    "--name", "InterviewPilot",
     "--noconfirm",
     "--windowed",
     "--onedir",  # onedir keeps users.db between runs (onefile would wipe it)

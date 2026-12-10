@@ -1,4 +1,4 @@
-"""Streamlit screens for the AI Interviewer app."""
+"""Streamlit screens for the InterviewPilot app."""
 
 import html
 import time
@@ -14,7 +14,7 @@ from landing import render_landing
 from theme import BRAND_SVG, apply_base_theme
 
 st.set_page_config(
-    page_title="AI Interviewer",
+    page_title="InterviewPilot",
     layout="centered",
 )
 
@@ -238,7 +238,7 @@ def show_topbar():
             <div class="card-head">
                 <div class="brand">
                     <span class="brand-mark">{BRAND_SVG}</span>
-                    <span><strong>AI Interviewer</strong><small><i></i>PRIYA IS ONLINE</small></span>
+                    <span><strong>InterviewPilot</strong><small><i></i>PRIYA IS ONLINE</small></span>
                 </div>
                 <div class="chip"><span>
                     <svg viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round">

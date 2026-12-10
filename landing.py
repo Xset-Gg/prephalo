@@ -10,7 +10,7 @@ LANDING_HTML = r"""
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Interviewer</title>
+  <title>InterviewPilot</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -340,11 +340,11 @@ LANDING_HTML = r"""
 <body>
   <header class="nav">
     <div class="container nav-inner">
-      <a class="brand" href="#home" aria-label="AI Interviewer home">
+      <a class="brand" href="#home" aria-label="InterviewPilot home">
         <span class="brand-mark">
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.5 7.5h9v9h-9z" stroke="white" stroke-width="1.7"/><path d="M12 3v4.5M12 16.5V21M3 12h4.5M16.5 12H21" stroke="white" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="2" fill="white"/></svg>
         </span>
-        AI Interviewer
+        InterviewPilot
       </a>
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="#home">Home</a>
@@ -378,7 +378,7 @@ LANDING_HTML = r"""
         </div>
         <div class="support reveal"><span><i></i>5-minute sessions</span><span><i></i>Video or text</span><span><i></i>Instant scorecard</span></div>
 
-        <div class="mock-shell reveal" aria-label="AI Interviewer product preview">
+        <div class="mock-shell reveal" aria-label="InterviewPilot product preview">
           <div class="mock-glow"></div>
           <div class="browser"><div class="browser-in">
             <div class="browser-bar">
@@ -389,7 +389,7 @@ LANDING_HTML = r"""
               <div class="video-panel ai">
                 <div class="ring"><div class="ring-in"><span>R</span></div></div>
                 <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <span class="video-label"><i></i>AI Interviewer · speaking</span>
+                <span class="video-label"><i></i>InterviewPilot · speaking</span>
               </div>
               <div class="side">
                 <div class="video-panel candidate-view"><span class="video-label">You</span></div>
@@ -496,10 +496,10 @@ LANDING_HTML = r"""
 
     <section class="section" id="comparison">
       <div class="container">
-        <div class="section-head reveal"><div class="eyebrow">Why AI Interviewer</div><h2>A smarter way to <span class="serif grad">prepare.</span></h2></div>
+        <div class="section-head reveal"><div class="eyebrow">Why InterviewPilot</div><h2>A smarter way to <span class="serif grad">prepare.</span></h2></div>
         <div class="comparison-grid">
           <article class="comparison traditional reveal"><h3>Traditional prep</h3><ul><li>Generic question lists</li><li>Little personal practice</li><li>Skill gaps stay hidden</li><li>Feedback rarely available</li><li>No clear next project</li></ul></article>
-          <article class="comparison ai reveal"><h3>AI Interviewer</h3><ul><li>Questions built from your resume</li><li>Focused 5-minute sessions</li><li>AI feedback on every answer</li><li>Resume skill-gap analysis</li><li>One practical project to build</li></ul></article>
+          <article class="comparison ai reveal"><h3>InterviewPilot</h3><ul><li>Questions built from your resume</li><li>Focused 5-minute sessions</li><li>AI feedback on every answer</li><li>Resume skill-gap analysis</li><li>One practical project to build</li></ul></article>
         </div>
       </div>
     </section>
@@ -519,10 +519,10 @@ LANDING_HTML = r"""
 
   <footer>
     <div class="container footer-main">
-      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M7.5 7.5h9v9h-9z" stroke="white" stroke-width="1.7"/><path d="M12 3v4.5M12 16.5V21M3 12h4.5M16.5 12H21" stroke="white" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="2" fill="white"/></svg></span>AI Interviewer</a><p>Practise smarter. Interview better. Grow faster.</p></div>
+      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M7.5 7.5h9v9h-9z" stroke="white" stroke-width="1.7"/><path d="M12 3v4.5M12 16.5V21M3 12h4.5M16.5 12H21" stroke="white" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="2" fill="white"/></svg></span>InterviewPilot</a><p>Practise smarter. Interview better. Grow faster.</p></div>
       <nav class="footer-links" aria-label="Footer navigation"><a href="#home">Home</a><a href="#how">How it works</a><a href="#features">Features</a><button class="login-link" style="border:0;background:none;padding:0;color:inherit;font:inherit;cursor:pointer">Log in</button></nav>
     </div>
-    <div class="container footer-bottom">© 2026 AI Interviewer. All rights reserved.</div>
+    <div class="container footer-bottom">© 2026 InterviewPilot. All rights reserved.</div>
   </footer>
 
   <script>

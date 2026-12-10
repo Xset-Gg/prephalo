@@ -81,7 +81,7 @@ def main():
         if not wait_until_up(url):
             raise SystemExit("The app server did not start.")
         webview.create_window(
-            "AI Interviewer", url, width=1360, height=880, min_size=(900, 640), background_color="#05050a"
+            "InterviewPilot", url, width=1360, height=880, min_size=(900, 640), background_color="#05050a"
         )
         webview.start()
     finally:
