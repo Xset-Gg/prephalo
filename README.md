@@ -1,4 +1,4 @@
-# InterviewPilot
+# PrepHalo
 
 Practise a real job interview with an AI video interviewer, for free.
 
@@ -47,8 +47,8 @@ On Windows, tick **"Add Python to PATH"** during installation.
 
 ### 2. Download this project
 ```
-git clone https://github.com/Xset-Gg/interview-pilot.git
-cd interview-pilot
+git clone https://github.com/Xset-Gg/prephalo.git
+cd prephalo
 ```
 (Or click the green **Code** button on GitHub, then **Download ZIP**, and unzip it.)
 
@@ -109,7 +109,7 @@ Your browser opens at **http://localhost:8501**. To stop the app, press `Ctrl + 
 pip install pywebview pyinstaller
 python build_exe.py
 ```
-The program is built in `dist/InterviewPilot/`. Put your `.env` file next to `InterviewPilot.exe`; the keys are never packed inside the program.
+The program is built in `dist/PrepHalo/`. Put your `.env` file next to `PrepHalo.exe`; the keys are never packed inside the program.
 
 ---
 

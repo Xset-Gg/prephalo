@@ -157,7 +157,7 @@ def _show_auth_intro(is_signup):
     )
     st.markdown(
         f"""
-        <div class="auth-brand"><span class="brand-mark">{BRAND_SVG}</span>InterviewPilot</div>
+        <div class="auth-brand"><span class="brand-mark">{BRAND_SVG}</span>PrepHalo</div>
         <div class="auth-panel">
             <span class="auth-eyebrow"><i></i>AI-powered mock interviews</span>
             <h2>{title}</h2>
@@ -205,7 +205,7 @@ def render_login():
         _show_auth_intro(False)
     with right:
         st.title("Welcome back")
-        st.caption("Sign in to your InterviewPilot account.")
+        st.caption("Sign in to your PrepHalo account.")
         with st.form("login_form"):
             email = st.text_input("Email address")
             password = st.text_input(
